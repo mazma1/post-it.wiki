@@ -1,5 +1,3 @@
-# Post It FAQs
-
 This is a short list of our frequently asked questions.
 
 ## Overview
